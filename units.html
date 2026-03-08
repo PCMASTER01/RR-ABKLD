@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+      <head>
+            <meta charset="UTF-8" />
+            <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+            <title>Units | Royal Rangers Abakaliki District</title>
+
+            <!-- Tailwind CSS CDN -->
+            <script src="https://cdn.tailwindcss.com"></script>
+
+            <!-- Fonts -->
+            <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+            <!-- Project styles and scripts -->
+            <link rel="stylesheet" href="./CSS/style.css">
+            <script defer src="./scripts.js"></script>
+
+      </head>
+
+      <body class="bg-[#e3e6f3] text-[#002366] min-h-screen">
+
+            <!-- Sticky Navbar -->
+            <header class="sticky top-0 z-[999] bg-white/90 backdrop-blur shadow">
+                  <nav class="max-w-7xl mx-auto flex items-center justify-between px-4 py-2">
+
+                        <div class="flex items-center gap-2">
+                              <img src="./ICONS/logo.jpeg" alt="Royal Rangers Logo" class="h-10 w-10 rounded-full border-2 border-[#FFD700]"/>
+                              <span class="font-bold text-lg tracking-wide text-[#002366]">Royal Rangers ABKLD</span>
+                        </div>
+
+                        <button id="nav-toggle" class="md:hidden p-2 rounded-lg focus:outline-none ripple" aria-label="Open Menu">
+                              <svg class="h-7 w-7 text-[#002366]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                              </svg>
+                        </button>
+
+                        <ul id="nav-menu" class="hidden md:flex gap-6 font-semibold text-base">
+                              <li><a href="index.html" class="hover:text-[#FFD700] transition">Home</a></li>
+                              <li><a href="about.html" class="hover:text-[#FFD700] transition">About Us</a></li>
+                              <li><a href="officers.html" class="hover:text-[#FFD700] transition">Officers</a></li>
+                              <li><a href="roll_call.html" class="hover:text-[#FFD700] transition">Roll Call</a></li>
+                              <li><a href="developers.html" class="hover:text-[#FFD700] transition">Developers</a></li>
+                        </ul>
+
+                  </nav>
+
+                  <!-- Mobile Menu -->
+                  <div id="mobile-menu" class="md:hidden fixed inset-0 bg-white/95 z-[1000] flex flex-col items-center justify-center gap-8 text-xl font-semibold hidden">
+                        <a href="index.html" class="hover:text-[#FFD700] transition" onclick="toggleMenu()">Home</a>
+                        <a href="about.html" class="hover:text-[#FFD700] transition" onclick="toggleMenu()">About Us</a>
+                        <a href="officers.html" class="hover:text-[#FFD700] transition" onclick="toggleMenu()">Officers</a>
+                        <a href="roll_call.html" class="hover:text-[#FFD700] transition" onclick="toggleMenu()">Roll Call</a>
+                        <a href="developers.html" class="hover:text-[#FFD700] transition" onclick="toggleMenu()">Developers</a>
+                  </div>
+
+            </header>
+
+
+            <!-- Units content -->
+            <main class="max-w-7xl mx-auto py-16 px-4 reveal">
+
+                  <h1 class="text-3xl font-bold mb-6 text-[#002366]">Royal Rangers Units</h1>
+
+                  <section class="units-list bg-white/80 rounded-2xl shadow-lg p-8">
+
+                        <p class="mb-4">Royal Rangers is organized into age-based units, each designed to provide age-appropriate activities, mentoring, and leadership opportunities. Here are the main units at ABKLD:</p>
+
+                        <ul class="list-disc pl-6 space-y-2 text-[#002366] mb-4">
+                              <li><strong>Ranger Kids (Ages 5–7):</strong> Fun, hands-on activities and Bible lessons for our youngest members.</li>
+                              <li><strong>Discovery Rangers (Ages 8–10):</strong> Adventure, skill-building, and spiritual growth for elementary-aged boys and girls.</li>
+                              <li><strong>Adventure Rangers (Ages 11–13):</strong> Challenging activities, leadership training, and service projects for pre-teens.</li>
+                              <li><strong>Expedition Rangers (Ages 14–17):</strong> Advanced leadership, mentoring, and life skills for teens preparing for adulthood.</li>
+                        </ul>
+
+                        <p>Each unit is led by trained leaders who guide members through a variety of activities, awards, and spiritual development programs.</p>
+
+                  </section>
+
+            </main>
+
+
+            <!-- Footer -->
+            <footer class="bg-[#002366] text-white py-8 mt-12 reveal">
+                  <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+                        <div>
+                              <span class="font-bold text-lg">Royal Rangers Abakaliki District</span>
+                              <span class="block text-sm mt-1">© 2025 All rights reserved.</span>
+                        </div>
+                        <div class="text-sm">
+                              Developed by <span class="font-semibold text-[#FFD700]">TechTitan</span> and team.
+                        </div>
+                  </div>
+            </footer>
+
+
+      </body>
+
+</html>

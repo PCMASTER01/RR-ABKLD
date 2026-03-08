@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | Royal Rangers Abakaliki District</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Project styles and scripts -->
+    <link rel="stylesheet" href="./CSS/style.css">
+    <script defer src="./scripts.js"></script>
+    <style>
+      .popup-bg {
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.7);
+        z-index: 2000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .popup-img {
+        max-width: 90vw;
+        max-height: 90vh;
+        border-radius: 18px;
+        box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+      }
+    </style>
+  </head>
+  <body class="bg-[#e3e6f3] text-[#002366] min-h-screen">
+    <!-- Sticky Navbar -->
+    <header class="sticky top-0 z-[999] bg-white/90 backdrop-blur shadow">
+      <nav class="max-w-7xl mx-auto flex items-center justify-between px-4 py-2">
+        <div class="flex items-center gap-2">
+          <img src="./ICONS/logo.jpeg" alt="Royal Rangers Logo" class="h-10 w-10 rounded-full border-2 border-[#FFD700]"/>
+          <span class="font-bold text-lg tracking-wide text-[#002366]">Royal Rangers ABKLD</span>
+        </div>
+        <button id="nav-toggle" class="md:hidden p-2 rounded-lg focus:outline-none ripple" aria-label="Open Menu">
+          <svg class="h-7 w-7 text-[#002366]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+        <ul id="nav-menu" class="hidden md:flex gap-6 font-semibold text-base">
+          <li><a href="index.html" class="hover:text-[#FFD700] transition">Home</a></li>
+          <li><a href="about.html" class="hover:text-[#FFD700] transition">About Us</a></li>
+          <li><a href="officers.html" class="hover:text-[#FFD700] transition">Officers</a></li>
+          <li><a href="roll_call.html" class="hover:text-[#FFD700] transition">Roll Call</a></li>
+          <li><a href="developers.html" class="hover:text-[#FFD700] transition">Developers</a></li>
+          <li><a href="gallery.html" class="hover:text-[#FFD700] transition">Gallery</a></li>
+        </ul>
+      </nav>
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="md:hidden fixed left-0 right-0 top-[64px] bg-white/95 z-[1000] flex flex-col items-center gap-4 text-xl font-semibold hidden px-6 py-8 shadow-lg border-t border-gray-200" style="backdrop-filter: blur(8px);">
+        <nav class="w-full flex flex-col items-center gap-4">
+          <a href="index.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Home</a>
+          <a href="about.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">About Us</a>
+          <a href="officers.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Officers</a>
+          <a href="roll_call.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Roll Call</a>
+          <a href="developers.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Developers</a>
+          <a href="gallery.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Gallery</a>
+        </nav>
+      </div>
+    </header>
+    <main class="max-w-7xl mx-auto py-16 px-4">
+      <h1 class="text-3xl font-bold mb-8 text-center text-[#002366]">Gallery</h1>
+      <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+        <!-- Images will be injected here by JS -->
+      </div>
+    </main>
+    <footer class="bg-[#002366] text-white py-8 mt-12 reveal">
+      <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div>
+          <span class="font-bold text-lg">Royal Rangers Abakaliki District</span>
+          <span class="block text-sm mt-1">© 2025 All rights reserved.</span>
+        </div>
+        <div class="text-sm">
+          Developed by <span class="font-semibold text-[#FFD700]">John Doe</span> and team.
+        </div>
+      </div>
+    </footer>
+    <script>
+      // List of image files (auto-generated, updated)
+      const imageFiles = [
+        "1756478898385.jpg","1756478898400.jpg","1756478898411.jpg","1756478899203.jpg","1756478899233.jpg","1756478899262.jpg","1756478899307.jpg","1756478899338.jpg","1756478899415.jpg","1756478899449.jpg","1756478899469.jpg","1756478899499.jpg","1756478899517.jpg","1756478899542.jpg","1756478900115.jpg","1756478900220.jpg","1756478900233.jpg","1756478900296.jpg","1756478900399.jpg","1756478900462.jpg","1756478900514.jpg","1756478900531.jpg","1756478900574.jpg","1756478900909.jpg","20241214_133330.jpg","20241214_133352.jpg","20241214_133355.jpg","20241214_133450.jpg","20241214_134407.jpg","20241214_134412.jpg","20241214_144746.jpg","20241214_144857.jpg","20241214_144911.jpg","20241214_144925.jpg","20241214_144928.jpg","20241214_144952.jpg","20241214_145122.jpg","20241214_152613.jpg","20241214_152957.jpg","20241214_154911.jpg","20241214_162046.jpg","20241214_171547.jpg","20241214_171551.jpg","20241214_171817.jpg","20241214_171838.jpg","20241214_171841.jpg","20241214_171849.jpg","20241214_171854.jpg","20241214_171923.jpg","20241214_171935.jpg","20241214_171943.jpg","20241214_172001.jpg","20241214_172018.jpg","20241214_172046.jpg","20241214_172100.jpg","20241214_172145.jpg","20241214_172159.jpg","20241214_172209.jpg","20241214_172214.jpg","20241214_172217.jpg","20241214_172223.jpg","20241214_172315.jpg","20241214_172320.jpg","20241214_172328.jpg","20241214_172501.jpg","20241214_172544.jpg","20241214_172554.jpg","20241214_172600.jpg","20241214_172710.jpg","20241214_172723.jpg","20241214_172732.jpg","20241214_172829.jpg","20241214_172846.jpg","20241214_172947.jpg","20241214_172953.jpg","20241214_172958.jpg","20241214_173000.jpg","20241214_173053.jpg","20241214_173103.jpg","20241214_173113.jpg","20241214_173117.jpg","20241214_173120.jpg","20241214_173216.jpg","20241214_173304.jpg","20241214_173320.jpg","20241214_173323.jpg","20241214_173451.jpg","20241214_173531.jpg","20241214_173541.jpg","20241214_173555.jpg","20241214_173651.jpg","20241214_173655.jpg","20241214_173721.jpg","20241214_173735.jpg","20241214_173739.jpg","20241214_173814.jpg","20241214_173826.jpg","20241214_173832.jpg","20241214_173838.jpg","20241214_173902.jpg","20241214_173912.jpg","20241214_173923.jpg","20241214_174029.jpg","20241214_174047.jpg","20241214_174052.jpg","20241214_174058.jpg","20241214_174100.jpg","20241214_174134.jpg","20241214_174153.jpg","20241214_174201(0).jpg","20241214_174201.jpg","20241214_174232.jpg","20241214_174233.jpg","20241214_174319.jpg","20241214_174327.jpg","20241214_174334.jpg","20241214_174337.jpg","20241214_174450.jpg","20241214_174505.jpg","20241214_174510.jpg","20241214_174519.jpg","20241214_174534.jpg","20241214_174539.jpg","20241214_174555.jpg","20241214_174602.jpg","20241214_174610.jpg","20241214_174639.jpg","20241214_174653.jpg","20241214_174659.jpg","20241214_174716.jpg","20241214_174727.jpg","20241214_174800.jpg","20241214_174813.jpg","20241214_174852.jpg","20241214_174859.jpg","20241214_174918.jpg","20241214_174934.jpg","20241214_174944.jpg","20241214_175052.jpg","20241214_175102.jpg","20241214_175104.jpg","20241214_175154.jpg","20241214_180009.jpg","20241214_180046.jpg","20241214_180102.jpg","20241214_180108.jpg","20241214_180117.jpg","20241214_180129.jpg","20241214_180202.jpg","20241214_180216.jpg","20241214_180253.jpg","20241214_180304.jpg","20241214_180307.jpg","20241214_180325(0).jpg","20241214_180326.jpg","20241214_180337.jpg","20241214_180425.jpg","20241214_180441.jpg","20241214_180448.jpg","20241214_180507.jpg","20241214_180947.jpg","20241214_180959.jpg","20241214_181001.jpg","20241214_181057.jpg","20241214_181100.jpg","20241214_181113.jpg","20241214_181144.jpg","20241214_181221.jpg","20250420_115325.jpg","20250427_112051.jpg","20250427_112132.jpg","20250427_112237.jpg","20250427_112244.jpg","20250427_114823.jpg","20250427_115119.jpg","20250427_115203.jpg","20250427_122455.jpg","20250427_122709.jpg","20250628_114755.jpg","20250628_115621.jpg","20250628_115639.jpg","20250628_120816.jpg","20250628_120825.jpg","20250628_120829.jpg","20250628_120833.jpg","20250628_120836.jpg","20250628_120843.jpg","20250628_120856.jpg","20250628_120904.jpg","20250628_120909.jpg","20250628_120932.jpg","20251102_125132.jpg","20251102_125234.jpg","20251102_125632.jpg","20251102_130525.jpg","20251102_140712.jpg","DS.png","img2.jpg","IMG_0245.JPG","IMG_0247.JPG","IMG_0248.JPG","IMG_0249.JPG","IMG_0250.JPG","IMG_0251.JPG","IMG_0252.JPG","IMG_0256.JPG","IMG_0257.JPG","IMG_0258.JPG","IMG_0259.JPG","IMG_0260.JPG","IMG_0261.JPG","IMG_0262.JPG","IMG_0263.JPG","IMG_0264.JPG","IMG_0265.JPG","IMG_0268.JPG","IMG_0270.JPG","IMG_0327.JPG","IMG_0338.JPG","IMG_0341.JPG","IMG_0350.JPG","IMG_0353.JPG","IMG_0360.JPG","IMG_0364.JPG","IMG_0367.JPG","IMG_0368.JPG","IMG_0369.JPG","IMG_0375.JPG","IMG_0378.JPG","IMG_0379.JPG","IMG_0380.JPG","IMG_0383.JPG","IMG_0390.JPG","IMG_0400.JPG","IMG_0404.JPG","IMG_0406.JPG","IMG_0408.JPG","IMG_0410.JPG","IMG_0413.JPG","IMG_0414.JPG","IMG_0416.JPG","IMG_0425.JPG","IMG_0428.JPG","IMG_0429.JPG","IMG_0432.JPG","IMG_0439.JPG","IMG_0440.JPG","IMG_0447.JPG","IMG_0448.JPG","IMG_0451.JPG","IMG_0452.JPG","IMG_0453.JPG","IMG_0454.JPG","IMG_0462.JPG","IMG_0464.JPG","IMG_0466.JPG","IMG_0475.JPG","IMG_0478.JPG","IMG_0479.JPG","IMG_0488.JPG","IMG_0491.JPG","IMG_0493.JPG","IMG_0494.JPG","IMG_0496.JPG","IMG_0498.JPG","IMG_0504.JPG","IMG_0506.JPG","IMG_0508.JPG","IMG_0510.JPG","IMG_0511.JPG","IMG_0513.JPG","IMG_0514.JPG","IMG_0517.JPG","IMG_0519.JPG","IMG_0521.JPG","IMG_0528.JPG","IMG_0529.JPG","IMG_0530.JPG","IMG_0531.JPG","IMG_0532.JPG","IMG_0533.JPG","IMG_0537.JPG","IMG_0540.JPG","IMG_0541.JPG","IMG_0543.JPG","IMG_0545.JPG","IMG_0546.JPG","IMG_0547.JPG","IMG_0548.JPG","IMG_0550.JPG","IMG_0551.JPG","IMG_0554.JPG","IMG_0556.JPG","IMG_0557.JPG","IMG_0564.JPG","IMG_0565.JPG","IMG_0567.JPG","IMG_0568.JPG","IMG_0570.JPG","IMG_0573.JPG","IMG_0576.JPG","IMG_0578.JPG","IMG_0581.JPG","IMG_0582.JPG","IMG_20251217_170458_341.jpg","IMG_20251217_170625_390.jpg","IMG_20251217_170912_657.jpg","IMG_20251217_170943_496.jpg","IMG_20251217_171000_905.jpg","IMG_20251217_171036_953.jpg","IMG_20251217_171205_523.jpg","IMG_20251217_171210_248.jpg","IMG_20251217_171318_767.jpg","IMG_20251217_171345_775.jpg","IMG_20251217_171407_265.jpg","IMG_20251217_171425_130.jpg","IMG_20251217_171440_490.jpg","IMG_20251217_172608_578.jpg","IMG_20251217_172615_006.jpg","IMG_20251217_172641_619.jpg","IMG_20251217_173045_926.jpg","IMG_20251217_175017_265.jpg","IMG_20251217_175108_061.jpg","IMG_20251217_175411_977.jpg","IMG_E0270.JPG","IMG_E0273.JPG","IMG_E0276.JPG","IMG_E0279.JPG","IMG_E0280.JPG","IMG_E0294.JPG","IMG_E0296.JPG","IMG_E0297.JPG","IMG_E0298.JPG","IMG_E0301.JPG","IMG_E0302.JPG","IMG_E0316.JPG","IMG_E0321.JPG","IMG_E0341.JPG","IMG_E0345.JPG","IMG_E0358.JPG","IMG_E0359.JPG","IMG_E0369.JPG","IMG_E0380.JPG","IMG_E0381.JPG","IMG_E0382.JPG","IMG_E0383.JPG","IMG_E0407.JPG","IMG_E0409.JPG","IMG_E0413.JPG","IMG_E0416.JPG","IMG_E0417.JPG","IMG_E0418.JPG","IMG_E0429.JPG","MD.png","photo3.jpg","RR-FLAG.jpeg","single.png","style.css","TO.png"
+      ];
+      const galleryGrid = document.getElementById('gallery-grid');
+      // Lazy loading using IntersectionObserver
+      function createGalleryItem(file) {
+        const div = document.createElement('div');
+        div.className = "rounded-xl overflow-hidden shadow-lg bg-white/80 p-2 flex items-center justify-center";
+        const img = document.createElement('img');
+        img.dataset.src = './IMAGES/' + file;
+        img.alt = file;
+        img.className = "w-full h-auto max-h-64 object-cover rounded-lg cursor-pointer lazy-img";
+        img.tabIndex = 0;
+        // Pop up logic
+        img.addEventListener('click', () => showPopup(img.src, file));
+        img.addEventListener('keydown', e => { if (e.key === 'Enter') showPopup(img.src, file); });
+        div.appendChild(img);
+        galleryGrid.appendChild(div);
+      }
+
+      imageFiles.forEach((file) => {
+        if (!file.match(/\.(jpg|jpeg|png|webp|gif|JPG|PNG|JPEG)$/)) return;
+        createGalleryItem(file);
+      });
+
+      // IntersectionObserver for lazy loading
+      const lazyImages = [];
+      function onIntersection(entries, observer) {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const img = entry.target;
+            if (img.dataset.src) {
+              img.src = img.dataset.src;
+              img.removeAttribute('data-src');
+            }
+            observer.unobserve(img);
+          }
+        });
+      }
+      document.querySelectorAll('.lazy-img').forEach(img => {
+        lazyImages.push(img);
+      });
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(onIntersection, { rootMargin: '100px' });
+        lazyImages.forEach(img => observer.observe(img));
+      } else {
+        // Fallback: just load all
+        lazyImages.forEach(img => { img.src = img.dataset.src; });
+      }
+      // Popup logic
+      function showPopup(src, alt) {
+        const bg = document.createElement('div');
+        bg.className = 'popup-bg';
+        bg.tabIndex = 0;
+        bg.addEventListener('click', () => document.body.removeChild(bg));
+        bg.addEventListener('keydown', e => { if (e.key === 'Escape') document.body.removeChild(bg); });
+        const img = document.createElement('img');
+        img.src = src;
+        img.alt = alt;
+        img.className = 'popup-img';
+        bg.appendChild(img);
+        document.body.appendChild(bg);
+        bg.focus();
+      }
+      // (Auto animate removed for performance)
+    </script>
+  </body>
+</html>

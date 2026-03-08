@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+      <head>
+            <meta charset="UTF-8" />
+            <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+            <title>Officers | Royal Rangers Abakaliki District</title>
+
+            <!-- Tailwind CSS CDN -->
+            <script src="https://cdn.tailwindcss.com"></script>
+
+            <!-- Fonts -->
+            <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+
+            <!-- Project styles and scripts -->
+            <!-- DEBUG: If you see a red border, CSS is NOT loading! -->
+            <link rel="stylesheet" href="./CSS/style.css">
+            
+            <script defer src="./scripts.js"></script>
+
+      </head>
+
+      <body class="bg-[#e3e6f3] text-[#002366] min-h-screen">
+
+            <!-- Sticky Navbar -->
+            <header class="sticky top-0 z-[999] bg-white/90 backdrop-blur shadow">
+                  <nav class="max-w-7xl mx-auto flex items-center justify-between px-4 py-2">
+
+                        <div class="flex items-center gap-2">
+                              <img src="./ICONS/logo.jpeg" alt="Royal Rangers Logo" class="h-10 w-10 rounded-full border-2 border-[#FFD700]"/>
+                              <span class="font-bold text-lg tracking-wide text-[#002366]">Royal Rangers Abakaliki District</span>
+                        </div>
+
+                        <button id="nav-toggle" class="md:hidden p-2 rounded-lg focus:outline-none ripple" aria-label="Open Menu">
+                              <svg class="h-7 w-7 text-[#002366]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                              </svg>
+                        </button>
+
+                        <ul id="nav-menu" class="hidden md:flex gap-6 font-semibold text-base">
+                              <li><a href="index.html" class="hover:text-[#FFD700] transition">Home</a></li>
+                              <li><a href="about.html" class="hover:text-[#FFD700] transition">About Us</a></li>
+                              <li><a href="officers.html" class="hover:text-[#FFD700] transition">Officers</a></li>
+                              <li><a href="roll_call.html" class="hover:text-[#FFD700] transition">Roll Call</a></li>
+                              <li><a href="developers.html" class="hover:text-[#FFD700] transition">Developers</a></li>
+                        </ul>
+
+                  </nav>
+
+                  <!-- Mobile Menu -->
+                  <div id="mobile-menu" class="md:hidden fixed left-0 right-0 top-[64px] bg-white/95 z-[1000] flex flex-col items-center gap-4 text-xl font-semibold hidden px-6 py-8 shadow-lg border-t border-gray-200" style="backdrop-filter: blur(8px);">
+                        <nav class="w-full flex flex-col items-center gap-4">
+                              <a href="index.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Home</a>
+                              <a href="about.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">About Us</a>
+                              <a href="officers.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Officers</a>
+                              <a href="roll_call.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Roll Call</a>
+                              <a href="developers.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Developers</a>
+                        </nav>
+                  </div>
+
+            </header>
+
+
+            <!-- Officers Grid -->
+            <main class="max-w-7xl mx-auto py-16 px-4 reveal">
+
+                  <h2 class="text-3xl font-bold mb-8 text-center text-[#002366]">District Officers</h2>
+
+                  <div class="grid gap-8 md:grid-cols-3 sm:grid-cols-2 grid-cols-1">
+                        <div class="bg-white/80 rounded-3xl shadow-2xl p-10 flex flex-col items-center text-center reveal">
+                              <img src="./officers images/District Commander.jpg" alt="District Commander" class="w-40 h-40 rounded-full border-4 border-[#FFD700] mb-6 object-cover cursor-pointer officer-img" data-rank="Col. Michael Ogbegbe" data-office="District Commander"/>
+                              <div class="mt-2 font-semibold text-lg text-[#002366]">Col. Michael Ogbegbe</div>
+                              <div class="text-sm text-[#FFD700]">District Commander</div>
+                              <h3 class="font-bold text-lg text-[#002366]">District Commander</h3>
+                              
+                        </div>
+                        
+                        <div class="bg-white/80 rounded-3xl shadow-2xl p-10 flex flex-col items-center text-center reveal">
+                              <img src="./officers images/Ass. District Commander Operations.jpg" alt="Ass District Commander Operations" class="w-40 h-40 rounded-full border-4 border-[#FFD700] mb-6 object-cover cursor-pointer officer-img" data-rank="Lt. Col Nweji Chukwuemeka" data-office="Ass District Commander Operations"/>
+                              <div class="mt-2 font-semibold text-lg text-[#002366]">Lt. Col Nweji Chukwuemeka</div>
+                              <div class="text-sm text-[#FFD700]">Ass District Commander Operations</div>
+                              <h3 class="font-bold text-lg text-[#002366]">Ass. District Commander Operations</h3>
+                              
+                        </div>
+                        
+                        <div class="bg-white/80 rounded-3xl shadow-2xl p-10 flex flex-col items-center text-center reveal">
+                              <img src="./officers images/Treasurer.jpg" alt="Treasurer" class="w-40 h-40 rounded-full border-4 border-[#FFD700] mb-6 object-cover cursor-pointer officer-img" data-rank="Maj Nwonu Original" data-office="Treasurer"/>
+                              <div class="mt-2 font-semibold text-lg text-[#002366]">Maj Nwonu Miracle</div>
+                              <div class="text-sm text-[#FFD700]">Treasurer</div>
+                              <h3 class="font-bold text-lg text-[#002366]">Treasurer</h3>
+                              
+                        </div>
+                        
+                        
+                        <div class="bg-white/80 rounded-3xl shadow-2xl p-10 flex flex-col items-center text-center reveal">
+                              <img src="./officers images/Provost Chief.jpg" alt="Provost Chief" class="w-40 h-40 rounded-full border-4 border-[#FFD700] mb-6 object-cover cursor-pointer officer-img" data-rank="Capt. Emmanuel Nwokpoku" data-office="Provost Chief"/>
+                              <div class="mt-2 font-semibold text-lg text-[#002366]">Capt. Emmanuel Nwokpoku</div>
+                              <div class="text-sm text-[#FFD700]">Provost Chief</div>
+                              <h3 class="font-bold text-lg text-[#002366]">Provost Chief</h3>
+                              
+                        </div>
+                        <div class="bg-white/80 rounded-3xl shadow-2xl p-10 flex flex-col items-center text-center reveal">
+                              <img src="./officers images/Training Officer.jpg" alt="Training Officer" class="w-40 h-40 rounded-full border-4 border-[#FFD700] mb-6 object-cover object-top cursor-pointer officer-img" data-rank="Capt. Orji Humphery" data-office="Training Officer"/>
+                              <div class="mt-2 font-semibold text-lg text-[#002366]">Capt. Orji Humphery</div>
+                              <div class="text-sm text-[#FFD700]">Training Officer</div>
+                              <h3 class="font-bold text-lg text-[#002366]">Training Officer</h3>
+                              
+                        </div>
+
+                        <div class="bg-white/80 rounded-3xl shadow-2xl p-10 flex flex-col items-center text-center reveal">
+                              <img src="./officers images/Squad Commander.jpg" alt="Squad Commander" class="w-40 h-40 rounded-full border-4 border-[#FFD700] mb-6 object-cover cursor-pointer officer-img" data-rank="Capt. Nwonu Marvellous" data-office="Squad Commander"/>
+                              <div class="mt-2 font-semibold text-lg text-[#002366]">Capt. Nwodu Marvellous</div>
+                              <div class="text-sm text-[#FFD700]">Squad Commander</div>
+                              <h3 class="font-bold text-lg text-[#002366]">Squad Commander</h3>
+                              
+                        </div>
+                        
+                        <div class="bg-white/80 rounded-3xl shadow-2xl p-10 flex flex-col items-center text-center reveal">
+                              <img src="./officers images/Officer in Charge of Medicals.jpg" alt="Officer in charge of medicals" class="w-40 h-40 rounded-full border-4 border-[#FFD700] mb-6 object-cover cursor-pointer officer-img" data-rank="Capt. Kalu Moses" data-office="Officer in charge of medicals"/>
+                              <div class="mt-2 font-semibold text-lg text-[#002366]">Capt. Kalu Moses</div>
+                              <div class="text-sm text-[#FFD700]">Officer in charge of medicals</div>
+                              <h3 class="font-bold text-lg text-[#002366]">Officer in Charge of Medicals</h3>
+                              
+                        </div>
+
+                        <div class="bg-white/80 rounded-3xl shadow-2xl p-10 flex flex-col items-center text-center reveal">
+                              <img src="./officers images/Welfare Officer.jpg" alt="Welfare Officer" class="w-40 h-40 rounded-full border-4 border-[#FFD700] mb-6 object-cover cursor-pointer officer-img" data-rank="Capt. Enoch" data-office="Welfare Officer"/>
+                              <div class="mt-2 font-semibold text-lg text-[#002366]">Capt. Enoch</div>
+                              <div class="text-sm text-[#FFD700]">Welfare Officer</div>
+                              <h3 class="font-bold text-lg text-[#002366]">Welfare Officer</h3>
+                              
+                        </div>
+                        
+                        <div class="bg-white/80 rounded-3xl shadow-2xl p-10 flex flex-col items-center text-center reveal">
+                              <img src="./officers images/Media Officer.jpg" alt="Media Officer" class="w-40 h-40 rounded-full border-4 border-[#FFD700] mb-6 object-cover cursor-pointer officer-img" data-rank="Lt. Godswill Emmanuel" data-office="Media Officer"/>
+                              <div class="mt-2 font-semibold text-lg text-[#002366]">Lt. Godswill Emmanuel</div>
+                              <div class="text-sm text-[#FFD700]">Media Officer</div>
+                              <h3 class="font-bold text-lg text-[#002366]">Media Officer</h3>
+                              
+                        </div>
+                        
+                        
+                        <div class="bg-white/80 rounded-3xl shadow-2xl p-10 flex flex-col items-center text-center reveal">
+                              <img src="./officers images/Sergeant Major.jpg" alt="Sergeant Major" class="w-40 h-40 rounded-full border-4 border-[#FFD700] mb-6 object-cover cursor-pointer officer-img" data-rank="MWO Jasper Moses" data-office="Sergeant Major"/>
+                              <div class="mt-2 font-semibold text-lg text-[#002366]">MWO Jasper Moses</div>
+                              <div class="text-sm text-[#FFD700]">Sergeant Major</div>
+                              <h3 class="font-bold text-lg text-[#002366]">Sergeant Major</h3>
+                              
+                        </div>
+                        
+                        <div class="bg-white/80 rounded-3xl shadow-2xl p-10 flex flex-col items-center text-center reveal">
+                              <img src="./officers images/Secretary.jpg" alt="Secretary" class="w-40 h-40 rounded-full border-4 border-[#FFD700] mb-6 object-cover cursor-pointer officer-img" data-rank="Sgt Golden Mmesoma" data-office="Secretary"/>
+                              <div class="mt-2 font-semibold text-lg text-[#002366]">Sgt Golden Mmesoma</div>
+                              <div class="text-sm text-[#FFD700]">Secretary</div>
+                              <h3 class="font-bold text-lg text-[#002366]">Secretary</h3>
+                              
+                        </div>
+
+
+
+                        
+                        <div class="bg-white/80 rounded-3xl shadow-2xl p-10 flex flex-col items-center text-center reveal">
+                              <img src="./officers images/Ex. Secretary.jpg" alt="Ex Secretary" class="w-40 h-40 rounded-full border-4 border-[#FFD700] mb-6 object-cover cursor-pointer officer-img" data-rank="Lt. Benjamin" data-office="Ex Secretary"/>
+                              <div class="mt-2 font-semibold text-lg text-[#002366]">Lt. Benjamin</div>
+                              <div class="text-sm text-[#FFD700]">Ex Secretary</div>
+                              <h3 class="font-bold text-lg text-[#002366]">Ex. Secretary</h3>
+                              
+                        </div>
+                  </div>
+
+            </main>
+
+
+            <!-- Footer -->
+            <footer class="bg-[#002366] text-white py-8 mt-12 reveal">
+                  <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+                        <div>
+                              <span class="font-bold text-lg">Royal Rangers Abakaliki District</span>
+                              <span class="block text-sm mt-1">© 2025 All rights reserved.</span>
+                        </div>
+                        <div class="text-sm">
+                              Developed by <span class="font-semibold text-[#FFD700]">TechTitan</span> and team.
+                        </div>
+                  </div>
+            </footer>
+
+
+      <!-- Officer Modal Popup -->
+      <div id="officer-modal" class="fixed inset-0 bg-black/60 flex items-center justify-center z-[2000] hidden">
+            <div class="bg-white rounded-2xl shadow-2xl p-8 max-w-xs w-full text-center relative">
+                  <button id="close-modal" class="absolute top-2 right-2 text-2xl text-gray-400 hover:text-[#FFD700]">&times;</button>
+                  <img id="modal-img" src="" alt="Officer" class="w-32 h-32 rounded-full border-4 border-[#FFD700] mx-auto mb-4 object-cover"/>
+                  <div id="modal-rank" class="font-bold text-xl text-[#002366] mb-1"></div>
+                  <div id="modal-office" class="text-[#FFD700] text-lg"></div>
+            </div>
+      </div>
+
+      <script>
+            document.querySelectorAll('.officer-img').forEach(img => {
+                  img.addEventListener('click', function() {
+                        document.getElementById('modal-img').src = this.src;
+                        document.getElementById('modal-img').alt = this.alt;
+                        document.getElementById('modal-rank').textContent = this.getAttribute('data-rank');
+                        document.getElementById('modal-office').textContent = this.getAttribute('data-office');
+                        document.getElementById('officer-modal').classList.remove('hidden');
+                  });
+            });
+            document.getElementById('close-modal').onclick = function() {
+                  document.getElementById('officer-modal').classList.add('hidden');
+            };
+            document.getElementById('officer-modal').addEventListener('click', function(e) {
+                  if (e.target === this) this.classList.add('hidden');
+            });
+      </script>
+      </body>
+
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+      <head>
+            <meta charset="UTF-8" />
+            <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+            <title>About Us | Royal Rangers Abakaliki District</title>
+
+            <!-- Tailwind CSS CDN -->
+            <script src="https://cdn.tailwindcss.com"></script>
+
+            <!-- Fonts -->
+            <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+            <!-- Project styles and scripts -->
+            <link rel="stylesheet" href="./CSS/style.css">
+            <script defer src="./scripts.js"></script>
+
+      </head>
+
+      <body class="bg-[#e3e6f3] text-[#002366] min-h-screen">
+
+            <!-- Sticky Navbar -->
+            <header class="sticky top-0 z-[999] bg-white/90 backdrop-blur shadow">
+                  <nav class="max-w-7xl mx-auto flex items-center justify-between px-4 py-2">
+
+                        <div class="flex items-center gap-2">
+                              <img src="./ICONS/logo.jpeg" alt="Royal Rangers Logo" class="h-10 w-10 rounded-full border-2 border-[#FFD700]"/>
+                              <span class="font-bold text-lg tracking-wide text-[#002366]">Royal Rangers ABKLD</span>
+                        </div>
+
+                        <button id="nav-toggle" class="md:hidden p-2 rounded-lg focus:outline-none ripple" aria-label="Open Menu">
+                              <svg class="h-7 w-7 text-[#002366]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                              </svg>
+                        </button>
+
+                        <ul id="nav-menu" class="hidden md:flex gap-6 font-semibold text-base">
+                              <li><a href="index.html" class="hover:text-[#FFD700] transition">Home</a></li>
+                              <li><a href="about.html" class="hover:text-[#FFD700] transition">About Us</a></li>
+                              <li><a href="officers.html" class="hover:text-[#FFD700] transition">Officers</a></li>
+                              <li><a href="roll_call.html" class="hover:text-[#FFD700] transition">Roll Call</a></li>
+                              <li><a href="developers.html" class="hover:text-[#FFD700] transition">Developers</a></li>
+                        </ul>
+
+                  </nav>
+
+                  <!-- Mobile Menu -->
+                  <div id="mobile-menu" class="md:hidden fixed left-0 right-0 top-[64px] bg-white/95 z-[1000] flex flex-col items-center gap-4 text-xl font-semibold hidden px-6 py-8 shadow-lg border-t border-gray-200" style="backdrop-filter: blur(8px);">
+                        <nav class="w-full flex flex-col items-center gap-4">
+                              <a href="index.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Home</a>
+                              <a href="about.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">About Us</a>
+                              <a href="officers.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Officers</a>
+                              <a href="roll_call.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Roll Call</a>
+                              <a href="developers.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Developers</a>
+                        </nav>
+                  </div>
+
+            </header>
+
+
+            <!-- Main: About -->
+            <main class="max-w-7xl mx-auto py-16 px-4 grid md:grid-cols-2 gap-10 items-center reveal">
+
+                  <div class="bg-white/90 rounded-2xl p-8 shadow-lg">
+                        <h2 class="text-3xl font-bold mb-4 text-[#002366]">About Us</h2>
+
+                        <p class="mb-4 text-[#002366]">The Royal Rangers, Abakaliki District, is a vibrant Christian mentoring ministry for boys and young men. Our mission is to evangelize, equip, and empower the next generation of Christlike servant leaders through adventure, skill-building, and spiritual growth.</p>
+
+                        <ul class="list-disc pl-6 space-y-2 text-[#002366]">
+                              <li>Founded on the values of integrity, courage, and service.</li>
+                              <li>Committed to holistic development: spiritual, physical, mental, and social.</li>
+                              <li>Active in community service, leadership training, and outdoor adventure.</li>
+                        </ul>
+
+                  </div>
+
+                  <div class="rounded-2xl bg-gradient-to-br from-[#FFD700]/30 to-[#002366]/10 p-8 shadow-lg flex flex-col justify-center">
+
+                        <h3 class="text-xl font-semibold mb-2 text-[#FF0000]">Our Core Values</h3>
+
+                        <ul class="space-y-2 text-[#002366]">
+                              <li><span class="font-bold text-[#FFD700]">Adventure:</span> Learning by doing, exploring, and growing together.</li>
+                              <li><span class="font-bold text-[#FFD700]">Leadership:</span> Building Christlike character and servant hearts.</li>
+                              <li><span class="font-bold text-[#FFD700]">Brotherhood:</span> Fostering lifelong friendships and teamwork.</li>
+                        </ul>
+
+                  </div>
+
+            </main>
+
+
+            <!-- Footer -->
+            <footer class="bg-[#002366] text-white py-8 mt-12 reveal">
+                  <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+                        <div>
+                              <span class="font-bold text-lg">Royal Rangers Abakaliki District</span>
+                              <span class="block text-sm mt-1">© 2025 All rights reserved.</span>
+                        </div>
+                        <div class="text-sm">
+                              Developed by <span class="font-semibold text-[#FFD700]">TechTitan</span> and team.
+                        </div>
+                  </div>
+            </footer>
+
+
+      </body>
+
+</html>

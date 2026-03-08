@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Developers | Royal Rangers Abakaliki District</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Project styles and scripts -->
+    <link rel="stylesheet" href="./CSS/style.css">
+    <script defer src="./scripts.js"></script>
+
+  </head>
+
+  <body class="bg-[#e3e6f3] text-[#002366] min-h-screen flex flex-col justify-between">
+
+    <!-- Sticky Navbar -->
+    <header class="sticky top-0 z-[999] bg-white/90 backdrop-blur shadow">
+      <nav class="max-w-7xl mx-auto flex items-center justify-between px-4 py-2">
+
+        <div class="flex items-center gap-2">
+          <img src="./ICONS/logo.jpeg" alt="Royal Rangers Logo" class="h-10 w-10 rounded-full border-2 border-[#FFD700]"/>
+          <span class="font-bold text-lg tracking-wide text-[#002366]">Royal Rangers ABKLD</span>
+        </div>
+
+        <button id="nav-toggle" class="md:hidden p-2 rounded-lg focus:outline-none ripple" aria-label="Open Menu">
+          <svg class="h-7 w-7 text-[#002366]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+
+        <ul id="nav-menu" class="hidden md:flex gap-6 font-semibold text-base">
+          <li><a href="index.html" class="hover:text-[#FFD700] transition">Home</a></li>
+          <li><a href="about.html" class="hover:text-[#FFD700] transition">About Us</a></li>
+          <li><a href="officers.html" class="hover:text-[#FFD700] transition">Officers</a></li>
+          <li><a href="roll_call.html" class="hover:text-[#FFD700] transition">Roll Call</a></li>
+          <li><a href="developers.html" class="hover:text-[#FFD700] transition">Developers</a></li>
+        </ul>
+
+      </nav>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="md:hidden fixed left-0 right-0 top-[64px] bg-white/95 z-[1000] flex flex-col items-center gap-4 text-xl font-semibold hidden px-6 py-8 shadow-lg border-t border-gray-200" style="backdrop-filter: blur(8px);">
+        <nav class="w-full flex flex-col items-center gap-4">
+          <a href="index.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Home</a>
+          <a href="about.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">About Us</a>
+          <a href="officers.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Officers</a>
+          <a href="roll_call.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Roll Call</a>
+          <a href="developers.html" class="w-full text-center py-3 rounded-lg hover:text-[#FFD700] hover:bg-[#f7e9b0] transition" onclick="toggleMenu()">Developers</a>
+        </nav>
+      </div>
+
+    </header>
+
+
+    <!-- TechTitan Portfolio -->
+    <main class="flex-1 flex flex-col items-center py-12 px-4 relative overflow-hidden" style="background: #181f2a;">
+      <div class="absolute inset-0 -z-10 pointer-events-none">
+        <div class="w-[600px] h-[600px] bg-gradient-to-tr from-[#FFD700]/40 via-[#002366]/40 to-[#FF0000]/40 rounded-full blur-3xl opacity-70 animate-pulse-slow absolute top-[-200px] left-[-200px]"></div>
+        <div class="w-[400px] h-[400px] bg-gradient-to-br from-[#00FFD0]/40 via-[#FFD700]/40 to-[#002366]/40 rounded-full blur-2xl opacity-60 animate-pulse-slow absolute bottom-[-100px] right-[-100px]"></div>
+        <div class="w-[300px] h-[300px] bg-gradient-to-tl from-[#ee2a7b]/40 via-[#FFD700]/40 to-[#6228d7]/40 rounded-full blur-2xl opacity-50 animate-pulse-slow absolute top-[40%] left-[-120px]"></div>
+      </div>
+          <style>
+            .glow {
+              box-shadow: 0 0 16px 4px #FFD70055, 0 0 32px 8px #00236622;
+            }
+            @keyframes pulse-slow {
+              0%, 100% { opacity: 0.7; filter: blur(32px); }
+              50% { opacity: 1; filter: blur(48px); }
+            }
+            .animate-pulse-slow {
+              animation: pulse-slow 6s ease-in-out infinite;
+            }
+          </style>
+      <!-- Profile Image Placeholder -->
+      <div class="relative flex flex-col items-center mb-8">
+        <div class="w-56 h-56 rounded-full bg-gradient-to-tr from-[#FFD700] via-[#002366] to-[#FF0000] flex items-center justify-center shadow-2xl ring-4 ring-[#FFD700] mb-4 glow" style="box-shadow: 0 0 32px 8px #FFD700, 0 0 64px 16px #00236644;">
+          <img src="./officers images/Media Officer.jpg" alt="TechTitan Profile" id="profile-img" class="w-52 h-52 rounded-full object-cover bg-white/30" />
+        </div>
+        <h1 class="text-4xl font-extrabold text-[#FFD700] drop-shadow-lg mb-2 glow">TechTitan</h1>
+        <h2 class="text-xl font-semibold text-[#002366] bg-[#FFD700] px-4 py-1 rounded-lg mb-2 glow">Frontend Engineer</h2>
+        <p class="text-[#FFD700] max-w-2xl text-center mb-4">I build beautiful, performant, and accessible web experiences. Passionate about modern JavaScript, React, UI/UX, and bringing ideas to life with code and creativity.</p>
+      </div>
+
+      <!-- About Section -->
+      <section class="w-full max-w-3xl bg-[#181f2a] rounded-2xl p-8 mb-8 shadow-2xl border border-[#FFD700] glow">
+        <h3 class="text-2xl font-bold text-[#FFD700] mb-2">About Me</h3>
+        <p class="text-white mb-2">Hi, I'm TechTitan, a passionate Frontend Engineer with 5+ years of experience building scalable, user-focused web applications. I specialize in React, Tailwind CSS, and modern JavaScript frameworks. My goal is to deliver pixel-perfect, accessible, and high-performance interfaces that delight users and drive business results.</p>
+        <ul class="list-disc pl-6 text-[#FFD700] space-y-1">
+          <li>Expert in HTML, CSS, JavaScript, React, and Tailwind CSS</li>
+          <li>Strong eye for design and detail</li>
+          <li>Advocate for accessibility and responsive design</li>
+          <li>Team player, mentor, and lifelong learner</li>
+        </ul>
+      </section>
+
+      <!-- Skills Section -->
+      <section class="w-full max-w-3xl bg-[#002366]/90 rounded-2xl p-8 mb-8 shadow-2xl border border-[#FFD700] text-white glow">
+        <h3 class="text-2xl font-bold text-[#FFD700] mb-2">Skills</h3>
+        <div class="flex flex-wrap gap-4 mt-4">
+          <span class="px-4 py-2 rounded-full bg-[#FFD700]/90 text-[#002366] font-semibold shadow glow">HTML5</span>
+          <span class="px-4 py-2 rounded-full bg-[#FFD700]/90 text-[#002366] font-semibold shadow glow">CSS3</span>
+          <span class="px-4 py-2 rounded-full bg-[#FFD700]/90 text-[#002366] font-semibold shadow glow">JavaScript (ES6+)</span>
+          <span class="px-4 py-2 rounded-full bg-[#FFD700]/90 text-[#002366] font-semibold shadow glow">React</span>
+          <span class="px-4 py-2 rounded-full bg-[#FFD700]/90 text-[#002366] font-semibold shadow glow">Tailwind CSS</span>
+          <span class="px-4 py-2 rounded-full bg-[#FFD700]/90 text-[#002366] font-semibold shadow glow">TypeScript</span>
+          <span class="px-4 py-2 rounded-full bg-[#FFD700]/90 text-[#002366] font-semibold shadow glow">UI/UX</span>
+          <span class="px-4 py-2 rounded-full bg-[#FFD700]/90 text-[#002366] font-semibold shadow glow">Accessibility</span>
+          <span class="px-4 py-2 rounded-full bg-[#FFD700]/90 text-[#002366] font-semibold shadow glow">Git</span>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="w-full max-w-3xl bg-white/90 rounded-2xl p-8 mb-8 shadow-2xl border border-[#FFD700] glow">
+        <h3 class="text-2xl font-bold text-[#002366] mb-2">Featured Projects</h3>
+        <div class="grid md:grid-cols-2 gap-6 mt-4">
+          <div class="bg-[#002366]/90 rounded-xl p-4 text-white shadow glow flex flex-col">
+            <h4 class="font-bold text-lg text-[#FFD700] mb-1">Modern Portfolio</h4>
+            <p class="text-sm mb-2">A sleek, responsive portfolio template built with React and Tailwind CSS, featuring dark mode and smooth animations.</p>
+            
+          </div>
+          <div class="bg-[#002366]/90 rounded-xl p-4 text-white shadow glow flex flex-col">
+            <h4 class="font-bold text-lg text-[#FFD700] mb-1">E-commerce UI Kit</h4>
+            <p class="text-sm mb-2">Reusable UI components for e-commerce platforms, focusing on accessibility and conversion optimization.</p>
+            
+          </div>
+        </div>
+      </section>
+
+      <!-- Social Media Section -->
+      <section class="w-full max-w-3xl bg-white/90 rounded-2xl p-8 mb-8 shadow-2xl border border-[#FFD700] flex flex-col items-center glow">
+        <h3 class="text-2xl font-bold text-[#002366] mb-4">Connect with Me</h3>
+        <div class="flex gap-6 justify-center">
+          <a href="https://wa.me/2348036359839" target="_blank" rel="noopener" class="group flex flex-col items-center">
+            <span class="w-14 h-14 flex items-center justify-center rounded-full bg-[#25D366] shadow-lg glow transition-transform group-hover:scale-110">
+              <svg fill="currentColor" viewBox="0 0 24 24" class="w-8 h-8 text-white"><path d="M20.52 3.48A11.87 11.87 0 0 0 12 0C5.37 0 0 5.37 0 12c0 2.11.55 4.16 1.6 5.97L0 24l6.22-1.63A11.93 11.93 0 0 0 12 24c6.63 0 12-5.37 12-12 0-3.19-1.24-6.19-3.48-8.52zM12 22c-1.85 0-3.67-.5-5.24-1.44l-.37-.22-3.69.97.99-3.59-.24-.37A9.94 9.94 0 0 1 2 12c0-5.52 4.48-10 10-10s10 4.48 10 10-4.48 10-10 10zm5.2-7.6c-.28-.14-1.65-.81-1.9-.9-.25-.09-.43-.14-.61.14-.18.28-.7.9-.86 1.08-.16.18-.32.2-.6.07-.28-.14-1.18-.44-2.25-1.4-.83-.74-1.39-1.65-1.55-1.93-.16-.28-.02-.43.12-.57.13-.13.28-.34.42-.51.14-.17.18-.29.28-.48.09-.19.05-.36-.02-.5-.07-.14-.61-1.47-.84-2.01-.22-.53-.45-.46-.62-.47-.16-.01-.36-.01-.56-.01-.19 0-.5.07-.76.34-.26.27-1 1-1 2.43s1.02 2.82 1.16 3.02c.14.2 2.01 3.08 4.88 4.2.68.29 1.21.46 1.62.59.68.22 1.3.19 1.79.12.55-.08 1.65-.67 1.89-1.32.23-.65.23-1.2.16-1.32-.07-.12-.25-.19-.53-.33z"/></svg>
+            </span>
+            <span class="mt-2 text-[#25D366] font-semibold">WhatsApp</span>
+          </a>
+          <a href="https://web.facebook.com/godswill.emmanuel.341731?_rdc=1&_rdr#" target="_blank" rel="noopener" class="group flex flex-col items-center">
+            <span class="w-14 h-14 flex items-center justify-center rounded-full bg-[#1877F3] shadow-lg glow transition-transform group-hover:scale-110">
+              <svg fill="currentColor" viewBox="0 0 24 24" class="w-8 h-8 text-white"><path d="M22.675 0h-21.35C.595 0 0 .592 0 1.326v21.348C0 23.408.595 24 1.326 24H12.82v-9.294H9.692v-3.622h3.127V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.797.143v3.24l-1.92.001c-1.504 0-1.797.715-1.797 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116C23.406 24 24 23.408 24 22.674V1.326C24 .592 23.406 0 22.675 0"/></svg>
+            </span>
+            <span class="mt-2 text-[#1877F3] font-semibold">Facebook</span>
+          </a>
+          <a href="http://instagram.com/officialgodswillemmanuel" target="_blank" rel="noopener" class="group flex flex-col items-center">
+            <span class="w-14 h-14 flex items-center justify-center rounded-full bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] shadow-lg glow transition-transform group-hover:scale-110">
+              <svg fill="currentColor" viewBox="0 0 24 24" class="w-8 h-8 text-white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.334 3.608 1.308.974.974 1.246 2.241 1.308 3.608.058 1.266.069 1.646.069 4.85s-.012 3.584-.07 4.85c-.062 1.366-.334 2.633-1.308 3.608-.974.974-2.241 1.246-3.608 1.308-1.266.058-1.646.069-4.85.069s-3.584-.012-4.85-.07c-1.366-.062-2.633-.334-3.608-1.308-.974-.974-1.246-2.241-1.308-3.608C2.175 15.647 2.163 15.267 2.163 12s.012-3.584.07-4.85c.062-1.366.334-2.633 1.308-3.608C4.515 2.497 5.782 2.225 7.148 2.163 8.414 2.105 8.794 2.094 12 2.094zm0-2.163C8.741 0 8.332.012 7.052.07 5.78.127 4.507.399 3.533 1.373 2.56 2.347 2.288 3.62 2.23 4.892 2.172 6.172 2.16 6.581 2.16 12s.012 5.828.07 7.108c.058 1.272.33 2.545 1.304 3.519.974.974 2.247 1.246 3.519 1.304 1.28.058 1.689.07 7.108.07s5.828-.012 7.108-.07c1.272-.058 2.545-.33 3.519-1.304.974-.974 1.246-2.247 1.304-3.519.058-1.28.07-1.689.07-7.108s-.012-5.828-.07-7.108c-.058-1.272-.33-2.545-1.304-3.519C19.545.399 18.272.127 17 .07 15.72.012 15.311 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a3.999 3.999 0 1 1 0-7.998 3.999 3.999 0 0 1 0 7.998zm6.406-11.845a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg>
+            </span>
+            <span class="mt-2 text-[#ee2a7b] font-semibold">Instagram</span>
+          </a>
+        </div>
+      </section>
+    </main>
+    <style>
+      .glow {
+        box-shadow: 0 0 16px 4px #FFD70055, 0 0 32px 8px #00236622;
+      }
+    </style>
+
+
+    <!-- Footer -->
+    <footer class="bg-[#002366] text-white py-6 mt-12 reveal">
+      <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div>
+          <span class="font-bold text-lg">Royal Rangers Abakaliki District</span>
+          <span class="block text-sm mt-1">© 2025 All rights reserved.</span>
+        </div>
+        <div class="text-sm">
+          Developed by <span class="font-semibold text-[#FFD700]">TechTitan</span> and team.
+        </div>
+      </div>
+    </footer>
+
+
+  </body>
+
+</html>
